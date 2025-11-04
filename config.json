@@ -1,0 +1,22 @@
+{
+  "bankroll_brl": 100.0,
+  "stake_mode": "fixed_pct",
+  "stake_pct": 0.02,
+  "min_stake_brl": 1.0,
+  "max_stake_brl": 10.0,
+  "oddsapi_key": "56d2858f74227ec76ba5271d5b88e2c6",
+  "sports": ["tennis_atp", "tennis_wta"],
+  "poll_seconds": 300,
+  "value_ev_threshold": 0.01,
+  "surebet_min_profit_pct": 0.005,
+  "email": {
+    "smtp_host": "smtp.office365.com",
+    "smtp_port": 587,
+    "use_starttls": true,
+    "from_email": "wil_lian1504@hotmail.com",
+    "from_name": "Alertas Tênis IA",
+    "to_email": "wil_lian1504@hotmail.com",
+    "username": "wil_lian1504@hotmail.com",
+    "password": "aojzdqfnycrpyjvo"
+  }
+}
